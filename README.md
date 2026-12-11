@@ -1,2 +1,2 @@
 # image-processing-project
-A simple Image Processing project using Python.
+Hand-Written-Digit-Recognition-System
